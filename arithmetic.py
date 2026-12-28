@@ -21,12 +21,12 @@ def div_num(a, b, line):
 
 
 def and_num(a, b):
-    return fix16((a & 65535) & (b & 65535))
+    return fix16(a & b)
 
 
 def or_num(a, b):
-    return fix16((a & 65535) | (b & 65535))
+    return fix16(a & b)
 
 
 def not_num(a):
-    return fix16((~a) & 65535)
+    return fix16(~a)
