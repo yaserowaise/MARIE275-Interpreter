@@ -29,8 +29,7 @@ def get_addr(arg, sym, line):
         a = int(arg, 16)
         if a >= 0 and a <= 4095:
             return a
-        if arg[0].isdigit() or arg.isupper():
-            raise ValueError(f"Error (line {line}): address out of range")
+        raise ValueError(f"Error (line {line}): address out of range")
     raise ValueError(f"Error (line {line}): undefined label {arg}")
 
 
