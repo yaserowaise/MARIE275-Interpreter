@@ -1,0 +1,54 @@
+/ Input: 5
+Input
+Store off
+Load base
+Store ptr
+Load n
+Store cnt
+loop1, Load cnt
+Skipcond 800
+Jump init2
+LoadI ptr
+Add off
+StoreI ptr
+Output
+Load ptr
+Add one
+Store ptr
+Load cnt
+Subt one
+Store cnt
+Jump loop1
+init2, Load base
+Store ptr
+Load n
+Store cnt
+Clear
+Store s
+loop2, Load cnt
+Skipcond 800
+Jump done
+Load s
+AddI ptr
+Store s
+Load ptr
+Add one
+Store ptr
+Load cnt
+Subt one
+Store cnt
+Jump loop2
+done, Load s
+Output
+Halt
+off, Dec 0
+ptr, Hex 0000
+cnt, Dec 0
+s, Dec 0
+one, Dec 1
+n, Dec 4
+base, Hex 0031
+a0, Dec 10
+a1, Dec -3
+a2, Dec 25
+a3, Dec 8
