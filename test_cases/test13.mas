@@ -1,0 +1,11 @@
+/ Input: none
+Load a
+Div b
+Store 020
+Load 020
+Subt b
+Skipcond 400
+Output
+Halt
+a, Dec 144
+b, Dec 12

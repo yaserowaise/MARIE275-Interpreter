@@ -1,0 +1,42 @@
+/ Input: 0
+input
+store cnt
+loop, load cnt
+skipcond 800
+jump after
+load Sum
+add ten
+store Sum
+load cnt
+subt one
+store cnt
+jump loop
+after, Load Sum
+Output
+Load sum
+Output
+Load A
+Add BEE
+Jump F00
+bad, Load errv
+Output
+Halt
+F00, Output
+Clear
+Skipcond 400
+Jump bad
+Subt one
+Skipcond 000
+Jump bad
+Load sev
+Output
+Halt
+cnt, Dec 0
+Sum, Dec 100
+sum, Dec 25
+ten, Dec 10
+one, Dec 1
+A, Dec 11
+BEE, Dec 22
+sev, Dec 7
+errv, Dec -1

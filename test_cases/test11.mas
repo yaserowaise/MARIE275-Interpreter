@@ -1,0 +1,33 @@
+/ Input: -7 2
+Load maxv
+Add one
+Output
+Div neg1
+Output
+Load n1
+Mult n2
+Output
+Input
+Store x
+Input
+Store y
+Load x
+Div y
+Output
+Load five
+Not
+Output
+And m1
+Or m2
+Output
+Halt
+maxv, Dec 32767
+one, Dec 1
+neg1, Hex FFFF
+n1, Dec 300
+n2, Dec 200
+five, Dec 5
+m1, Hex 00FF
+m2, Hex 8000
+x, Dec 0
+y, Dec 0
